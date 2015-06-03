@@ -1,7 +1,7 @@
 ## Contents
-1.[변수명](#변수명)
-1.[Dao메소드명](#Dao메소드명)
-1.[Getter/Setter](#getter-setter)
+1. [변수명](#변수명)
+1. [Dao메소드명](#Dao메소드명)
+1. [Getter/Setter](#getter-setter)
 
 ## 변수명
 camel case
