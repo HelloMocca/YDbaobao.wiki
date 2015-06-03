@@ -6,7 +6,7 @@
 5. [Quotes](#quotes)
 
 ## CSS Contents
-1. [Whitespace]{#css-whtitespace)
+1. [Whitespace](#css-whtitespace)
 2. [Padding/Margin](#padding-margin)
 3. [Color](#color)
 
