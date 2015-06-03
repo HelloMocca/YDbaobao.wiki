@@ -36,7 +36,7 @@ var el = '<span class="list-span">' + test + '</span>'; (o)
 ```
 
 ## Loop
-for문안에서 element.length 사용하지 말아주세요. O(2^n) 시간복잡도가 발생합니다
+**for문안에서 element.length 사용하지 말아주세요. O(n^2) 시간복잡도가 발생합니다**
 
 ```javascript
 for(var i = 0; i < obj.length; i++) {
