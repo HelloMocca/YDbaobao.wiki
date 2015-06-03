@@ -6,7 +6,7 @@
 5. [Quotes](#quotes)
 
 ## CSS Contents
-1. [Whitespace]{#csswhitespace)
+1. [Whitespace]{#css-whtitespace)
 2. [Padding/Margin](#padding-margin)
 3. [Color](#color)
 
@@ -54,7 +54,7 @@ include나 헷갈릴 부분은 코멘트를 남겨주세요
 ```
 
 ## CSS Whtitespace
-*	
+** 세미콜론 뒤에 스페이스 없이**	
 ```
 position: absolute; (x)
 
