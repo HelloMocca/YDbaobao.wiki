@@ -1,8 +1,8 @@
 ## Contents
-1. Arrays(#arrays)
-1. Objects(#objects)
-1. String(#string)
-1. loop(#loop)
+1. [Arrays](#arrays)
+1. [Objects](#objects)
+1. [String](#string)
+1. [Loop](#loop)
 
 ## Arrays
 
@@ -36,7 +36,25 @@ var el = '<span class="list-span">' + test + '</span>'; (o)
 ```
 
 ## Loop
+for문안에서 element.length 사용하지 말아주세요. O(2^n) 시간복잡도가 발생합니다
 
 ```
+for(var i = 0; i < obj.length; i++) {
+  // do something                                      (x)
+}
+
+for(var i = 0, length = obj.length; i < length; i++) {
+  // do something
+} 
+
+or
+
+var length = obj.length;
+for(var i = 0; i < length; i++) {
+  // do something
+}
+
+
+
 
 ```
