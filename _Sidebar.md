@@ -14,7 +14,7 @@
 
 ### Code Convention
  - [[HTML/CSS | HTML-CSS]]
- - JavaScript
+ - [[JavaScript | Javascript]]
  - Java
 
 ### 회의록
