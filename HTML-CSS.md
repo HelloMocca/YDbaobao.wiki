@@ -1,9 +1,9 @@
 ## HTML Contents
-1. [Doctype](#Doctype)
-2. [Id/Class naming](#Id/Class naming)
-3. [Comments](#Comments)
-4. [Whitespace](#Whitespace)
-5. [Quotes](#Quotes)
+1. [Doctype](#doctype)
+2. [Id/Class naming](#idclass-naming)
+3. [Comments](#comments)
+4. [Whitespace](#whitespace)
+5. [Quotes](#quotes)
 
 ## CSS Contents
 1. [Whitespace]
