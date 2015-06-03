@@ -31,7 +31,7 @@
 ```
 
 ## Comments
-include나 헷갈릴 부분은 코멘트를 남겨주세요
+**include나 헷갈릴 부분은 코멘트를 남겨주세요**
 ```
 <!-- 상단 navigator -->
 <%@ include file="./commons/_topNav.jsp"%>
@@ -46,7 +46,7 @@ include나 헷갈릴 부분은 코멘트를 남겨주세요
 ```
 ## Quotes
 
-** html태그 내에서는 doble quote("") 사용 **
+**html태그 내에서는 doble quote("") 사용**
 ```
 <div id='item-container' class='wrap content'> (x)
 
@@ -54,7 +54,7 @@ include나 헷갈릴 부분은 코멘트를 남겨주세요
 ```
 
 ## CSS Whtitespace
-** 세미콜론 뒤에 스페이스 없이**	
+**세미콜론 뒤에 스페이스 없이**	
 ```
 position: absolute; (x)
 
