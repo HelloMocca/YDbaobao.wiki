@@ -6,8 +6,9 @@
 5. [Quotes](#quotes)
 
 ## CSS Contents
-1. [Whitespace]
-2. [Color]
+1. [Whitespace]{#csswhitespace)
+2. [Padding/Margin](#padding-margin)
+3. [Color](#color)
 
 ## Doctype
 **Html5 style**
@@ -22,14 +23,11 @@
 ## Id/Class naming
 
 **single dash(-)**
+**btn, lbl, div, input과 같이 사용하는 태그명을 붙여주세요**
 ```
-//good
-<div id="main-container">
+<div id="mainContainer"> // camel case (x)
 
-<button class="update-category-btn">
-
-//bad
-<div id="mainContainer"> // camel case
+<button class="update-category-btn"> (o)
 ```
 
 ## Comments
@@ -42,19 +40,38 @@ include나 헷갈릴 부분은 코멘트를 남겨주세요
 ```
 ## Whitespace
 ```
-//good
-<div id="main-container">
+<div id = "main-container"> (x)
 
-//bad
-<div id = "main-container">
+<div id="main-container"> (o)
 ```
 ## Quotes
 
 ** html태그 내에서는 doble quote("") 사용 **
 ```
-//good
-<div id="item-container" class="wrap content">
+<div id='item-container' class='wrap content'> (x)
 
-//bad
-<div id='item-container' class='wrap content'>
+<div id="item-container" class="wrap content"> (o)
+```
+
+## CSS Whtitespace
+*	
+```
+position: absolute; (x)
+
+position:absolute; (o)
+```
+
+## Padding/Margin
+```
+padding-top:5px; padding-bottom:5px (x)
+
+padding:5px 0px 2px 5px; (o)
+```
+
+## Color
+**Hex 코드 사용해주세요**
+```
+whilte (x)
+
+#fff (o)
 ```
