@@ -43,18 +43,17 @@ for(var i = 0; i < obj.length; i++) {
   // do something                                      (x)
 }
 
+
+
 for(var i = 0, length = obj.length; i < length; i++) {
-  // do something
+  // do something                                      (o)
 } 
 
 or
 
 var length = obj.length;
 for(var i = 0; i < length; i++) {
-  // do something
+  // do something                                       (o)
 }
-
-
-
 
 ```
