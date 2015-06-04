@@ -1,14 +1,16 @@
 ## HTML Contents
 1. [Doctype](#doctype)
-2. [Id/Class naming](#idclass-naming)
-3. [Comments](#comments)
-4. [Whitespace](#whitespace)
-5. [Quotes](#quotes)
+1. [Id/Class naming](#idclass-naming)
+1. [Comments](#comments)
+1. [Whitespace](#whitespace)
+1. [Quotes](#quotes)
 
 ## CSS Contents
 1. [Whitespace](#css-whtitespace)
-2. [Padding/Margin](#padding-margin)
-3. [Color](#color)
+1. [Padding/Margin](#padding-margin)
+1. [Color](#color)
+1. [Comments](#css-comments)
+
 
 ## Doctype
 **Html5 style**
@@ -74,4 +76,31 @@ padding:5px 0px 2px 5px; (o)
 whilte (x)
 
 #fff (o)
+```
+
+## CSS Comments
+- 여러 페이지에서 사용하는 css의 경우 주석으로 페이지를 구분해주세요
+
+```
+/* horizontalCategory.jsp */
+
+#horizontal-category-menu {
+	width:100%;
+	outline:1px solid #EA6576;
+}
+
+#horizontal-category-menu ul {
+	list-style:none;
+	text-align:center;
+	padding:10px 0px 10px 0px;
+	margin:0;
+}
+```
+
+- 범용으로 사용하는 CSS는 위쪽에 배치해주세요.
+```
+.btn {
+ color:#fff
+}
+
 ```
