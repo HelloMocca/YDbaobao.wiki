@@ -4,6 +4,7 @@ AdminController|Category      |/admin/manage/category  |  GET   |
 AdminController|Category      |/admin/manage/category  |  POST   | 
 AdminController|Category      |/admin/manage/category/{categoryId}/{categoryName}  |  PUT   |
 AdminController|Category      |/admin/manage/category/{categoryId}  |  DELETE   | 
-BrandContorller|Brand         |/brand/search           |  GET |
+BrandController|Brand         |/brand/search           |  GET |
+BrandController|Prdoucts      |/brand/products/{brandId}| GET |
 
 
