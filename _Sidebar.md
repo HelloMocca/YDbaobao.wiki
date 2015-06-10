@@ -24,3 +24,4 @@
 
 ### 회의록
 - [[2015.06.01 | 회의_2015.06.01]]
+- [2015.06.09](https://docs.google.com/spreadsheets/d/12A1d6tZh-WdtJxpe062rwYxHV2u_r8Hxnh3QoqkGzPE/edit#gid=0)
