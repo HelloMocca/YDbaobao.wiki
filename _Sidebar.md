@@ -13,7 +13,7 @@
 - [[Admin Product | Admin-Product]]
 - [[Admin Category | Admin-Category]]
 - [[Admin Order | Admin-Order]]
-- [[Admin Order | Admin Order]]
+- [[Admin Config | Admin Config]]
 
 ### 미팅 관련
 - [[궁금한점 | 궁금한점]]
