@@ -5,6 +5,7 @@
 - [[Customer | Customer]]
 - [[Brand | Brand]]
 - [[Product | Product]]
+- [[AdminCustomer | AdminCustomer]]
 - [[AdminBrand | AdminBrand]]
 - [[AdminProduct | AdminProduct]]
 - [[AdminCategory | AdminCategory]]
