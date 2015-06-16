@@ -7,11 +7,11 @@
 - [[Product | Product]]
 - [[Cart | Cart]]
 - [[Order | Order]]
-- [[Admin Customer | AdminCustomer]]
-- [[Admin Brand | AdminBrand]]
-- [[Admin Product | AdminProduct]]
-- [[Admin Category | AdminCategory]]
-- [[Admin Order | AdminOrder]]
+- [[Admin Customer | Admin-Customer]]
+- [[Admin Brand | Admin-Brand]]
+- [[Admin Product | Admin-Product]]
+- [[Admin Category | Admin-Category]]
+- [[Admin Order | Admin-Order]]
 
 ### 미팅 관련
 - [[궁금한점 | 궁금한점]]
