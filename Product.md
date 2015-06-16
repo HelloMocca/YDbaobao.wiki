@@ -2,5 +2,5 @@
 -----------|-------------|------------------------|
 GET        | 인덱스에서 페이지상품 보여주기  | /?page=  |
 GET        | 상품 상세보기  | /products/{productId} |
-GET        | 카테고리 별 상품보기  | /products/{categoryId}?page= |
-GET        | 카테고리 별 브랜드 상품보기  | /products/{categoryId}/{brandId}?page= |
+GET        | 카테고리 별 상품보기  | /products/categories/{categoryId}?page= |
+GET        | 카테고리 별 브랜드 상품보기  | /products/categories/{categoryId}/brands/{brandId}?page= |
