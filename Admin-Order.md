@@ -2,4 +2,4 @@
 -----------|-------------------------------|------------------------|
 GET        | 고객 주문 내역 페이지 호출        |  /admin/orders          |
 POST       | 관리자가 주문서 작성              | /admin/orders           |
-PUT        | 고객 주문 상태 수정(승인대기->승인) | /admin/orders/{orderId}|
+PUT        | 고객 주문 상태 수정              | /admin/orders/{orderId}|
