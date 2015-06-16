@@ -2,6 +2,7 @@
 - [[팀역할 | 팀역할]]
 
 ### Rest API Document
+- [[Home | Home]]
 - [[Customer | Customer]]
 - [[Brand | Brand]]
 - [[Product | Product]]
