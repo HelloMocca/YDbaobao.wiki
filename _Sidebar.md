@@ -8,6 +8,7 @@
 - [[Product | Product]]
 - [[Cart | Cart]]
 - [[Order | Order]]
+- [[Search | Search]]
 - [[Admin Customer | Admin-Customer]]
 - [[Admin Brand | Admin-Brand]]
 - [[Admin Product | Admin-Product]]
